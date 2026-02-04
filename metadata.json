@@ -1,0 +1,8 @@
+
+{
+  "name": "Orange Glow - Premium Exfoliating Gel",
+  "description": "A high-conversion landing page for Orange Exfoliating Whitening Gel featuring an AI Beauty Assistant, product benefits, and a seamless checkout experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
